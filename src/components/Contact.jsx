@@ -45,14 +45,28 @@ export default function Contact() {
       <div className="grid grid-cols-12 gap-x-4 gap-y-6">
         <div className="col-span-12 md:col-span-3">
           <p className="label text-muted">(05) — Contact</p>
-          <img
-            src="/images/yusuf-seated.webp"
-            srcSet="/images/yusuf-seated-sm.webp 480w, /images/yusuf-seated.webp 900w"
-            sizes="(min-width: 768px) 20vw, 40vw"
-            alt="Yusuf Abdulazeez seated in a navy suit with a Class of 2024 stole"
-            loading="lazy"
-            className="mt-8 aspect-[2/3] w-40 rounded-[2px] object-cover md:w-full md:max-w-[15rem]"
-          />
+          <dl className="mt-8 max-w-[17rem] divide-y divide-line border-y border-line">
+            <div className="py-3">
+              <dt className="sr-only">Status</dt>
+              <dd className="flex items-center gap-3 font-display text-lg">
+                <span aria-hidden="true" className="relative flex size-2.5 shrink-0">
+                  <span className="absolute inset-0 rounded-full bg-accent opacity-60 motion-safe:animate-ping" />
+                  <span className="relative size-2.5 rounded-full bg-accent shadow-[0_0_12px_2px_rgba(143,240,208,0.45)]" />
+                </span>
+                Open to work
+              </dd>
+            </div>
+            {[
+              ['Roles', 'Full-time · Freelance'],
+              ['Based', 'Lagos, Nigeria'],
+              ['Works', 'Remote · Hybrid · On-site'],
+            ].map(([k, v]) => (
+              <div key={k} className="flex items-baseline justify-between gap-4 py-3">
+                <dt className="label text-muted">{k}</dt>
+                <dd className="text-right text-sm">{v}</dd>
+              </div>
+            ))}
+          </dl>
         </div>
         <div className="col-span-12 md:col-span-9">
           <p className="font-serif text-3xl text-muted italic md:text-4xl">Have a project in mind?</p>

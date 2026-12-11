@@ -44,7 +44,6 @@ Change it there and every section updates.
 | Hero portrait | `public/images/yusuf-portrait.webp` and `-sm` |
 | Passport photo (hero) | `public/images/yusuf-passport.webp` and `-sm` |
 | About photo | `public/images/yusuf-suit.webp` and `-sm` |
-| Contact photo | `public/images/yusuf-seated.webp` and `-sm` |
 | CV | `public/Yusuf_Abdulazeez_CV.pdf` (replace the file, keep the name) |
 | Link preview image | `public/og-image.jpg` (1200 × 630) |
 
